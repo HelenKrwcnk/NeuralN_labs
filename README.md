@@ -375,6 +375,4 @@ NeuralN_labs/
 <div align="center">
 <br>
 
-Если репозиторий пригодился — поставьте ⭐
-
 </div>
